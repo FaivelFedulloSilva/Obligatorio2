@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Server", "Server.csproj", "{2B7BFC11-B4E4-4D6A-AE2E-FA940B9E8A6E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "..\Common\Common.csproj", "{F160D890-E771-4E50-9A58-C7CC4B98B2E7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client", "..\Client\Client.csproj", "{75A63665-A76D-4E86-B202-DC4139EA632D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B7BFC11-B4E4-4D6A-AE2E-FA940B9E8A6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B7BFC11-B4E4-4D6A-AE2E-FA940B9E8A6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B7BFC11-B4E4-4D6A-AE2E-FA940B9E8A6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B7BFC11-B4E4-4D6A-AE2E-FA940B9E8A6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F160D890-E771-4E50-9A58-C7CC4B98B2E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F160D890-E771-4E50-9A58-C7CC4B98B2E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F160D890-E771-4E50-9A58-C7CC4B98B2E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F160D890-E771-4E50-9A58-C7CC4B98B2E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75A63665-A76D-4E86-B202-DC4139EA632D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75A63665-A76D-4E86-B202-DC4139EA632D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75A63665-A76D-4E86-B202-DC4139EA632D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75A63665-A76D-4E86-B202-DC4139EA632D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {28BA23E1-ABC3-4D1A-8375-B22DE4134895}
+	EndGlobalSection
+EndGlobal
